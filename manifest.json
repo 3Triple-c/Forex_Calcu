@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Forex Calculator",
+  "description": "Calculate pip values and lot sizes for Forex trading.",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "ForexIcon1.png",
+      "48": "ForexIcon1.png",
+      "128": "ForexIcon1.png"
+    }
+  },
+  "permissions": []
+}
